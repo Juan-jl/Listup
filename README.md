@@ -33,9 +33,9 @@ O aplicativo funciona **offline**, com os dados armazenados localmente no dispos
 * **MVVM** — arquitetura utilizada para organização e separação das responsabilidades da aplicação
 * **Visual Studio** — ambiente de desenvolvimento
 
-## Execução
+## Compilação e execução
 
-Para executar o aplicativo Android, é necessário instalar o **Visual Studio Community** no Windows, com os componentes de desenvolvimento Xamarin. Após abrir o arquivo [Listup.sln](Project/Listup.sln) no Visual Studio, restaure os pacotes NuGet e selecione a plataforma Android como destino de compilação. Em seguida, configure o modo de compilação para Release e gere o arquivo APK. Por fim, transfira o APK para o dispositivo Android e abra-o para realizar a instalação do aplicativo.
+Para compilar e o aplicativo Android, é necessário instalar o **Visual Studio Community** no Windows, com os componentes de desenvolvimento Xamarin. Após abrir o arquivo [Listup.sln](Project/Listup.sln) no Visual Studio, restaure os pacotes NuGet e selecione a plataforma Android como destino de compilação. Para executar, configure o modo de compilação para Release e gere o arquivo APK. Por fim, transfira o APK para o dispositivo Android e abra-o para realizar a instalação do aplicativo.
 
 ## Licença
 
